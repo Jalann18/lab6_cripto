@@ -48,3 +48,5 @@ docker compose up -d
   Mediante fuerza bruta, identifique el `id` y el secreto del usuario `admin` (su **primera** bandera). Documente cuanto tardó en realizar esto.
 
 3. Mediante inyección SQL, encuentre segunda bandera (no corresponde a ninguno de los usuarios vistos anteriormente). Extrapolando lo que demoró en encontrar al usuario `admin`. ¿Cuánto habría tardado en realizar esto por fuerza bruta?
+
+4. Explique por qué se puede realizar inyección SQL y que debería modificar en el código fuente para mitigar esta vulnerabilidad.
