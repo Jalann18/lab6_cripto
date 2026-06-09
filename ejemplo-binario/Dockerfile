@@ -12,7 +12,7 @@ RUN g++ -O3 main.cpp -o main
 
 FROM base AS final
 
-RUN apk add --no-cache libstdc++
+RUN apk add --no-cache libstdc++ socat
 
 ARG UID=10001
 RUN adduser \
@@ -29,4 +29,4 @@ WORKDIR /opt/app
 
 COPY --from=build /opt/app/main main
 
-CMD [ "./main" ]
+CMD [ "socat", "TCP-LISTEN:8080,fork,reuseaddr,shut-none", "EXEC:./main,end-close" ]

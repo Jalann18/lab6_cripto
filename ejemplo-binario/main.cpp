@@ -37,4 +37,6 @@ int main(void) {
     std::cout << "Contraseña incorrecta!" << std::endl;
     std::cout << "Intenta de nuevo!" << std::endl;
   }
+
+  return 0;
 }
