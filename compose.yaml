@@ -1,0 +1,5 @@
+name: poc-cripto
+
+include:
+  - path: ./hardcoded-credentials/compose.yaml
+  - path: ./injection/compose.yaml
